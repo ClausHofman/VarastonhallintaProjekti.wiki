@@ -1,4 +1,4 @@
-### **Sanomanvälitys**
+### Sanomanvälitys
 Asiakas-palvelin-sovelluksissa (Client-Server Application) asiakas ja pavelin keskustelevat verkon kautta käyttäen erilaisia sanomarakenteita.
 
 ## Vakiomittainen sanoma
