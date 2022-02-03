@@ -20,4 +20,4 @@ Useita eri tietoja sisältävä sanoma luodaan usein käyttämällä otsikko-dat
 ## Tarkisteet
 Sanoma voi vioittua siirettäessä. Tästä käytetään yleisesti termiä korruptoitua (corrupt). Sen havaitsemiseksi läheteettävästä datasta, otsikoist ja mahdollisista alku- ja loppumerkeistä lasketaan sovitun algoritmin mukaan tarkiste. Yksinkertaisen tarkisteen perusteella voidaan havaita sanoman muuttuminen. Monimutkaisemman tarkisteen avulla voidaan myös korjata pieniä virheitä (ns. bittivirheet).
 
-!(https://github.com/ClausHofman/VarastonhallintaProjekti/blob/main/docs/pictures/4.png)
+![](https://github.com/ClausHofman/VarastonhallintaProjekti/blob/main/docs/pictures/4.png)
