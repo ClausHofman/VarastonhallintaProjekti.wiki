@@ -4,7 +4,7 @@ Asiakas-palvelin-sovelluksissa (Client-Server Application) asiakas ja pavelin ke
 ## Vakiomittainen sanoma
 Yksinkertaisin rakenne on vakiomittainen sanoma. Siinä on aina tietty määrä merkkejä, esim, 30 merkkiä. Jos lähetettävän tiedon eli ns. hyötykuorman pituus on lyhyempi, sen perään lisätään täytemerkkejä (padding). Käytettävä täytemerkki määritellään. Se voi olla esim. NULL-merkki, välilyönti tai jokin erikoismerkki
 
-![Vakiomittainen sanoma](https://github.com/ClausHofman/VarastonhallintaProjekti/commit/7db7aefb4da378ebfa3d5800bd77d2ca721a87f9#diff-a7cf039406c660dc12bd51c6411108052b303c25099db52b7593306734792672)
+![Vakiomittainen sanoma]https://github.com/ClausHofman/VarastonhallintaProjekti/blob/main/docs/pictures/2.png
 
 ## Alku- ja loppumerkillä rajoitettu sanoma
 Sanoman alussa on sovittu alkumerkki, yleensä jokin erikoismerkki. Sanoman viimeisenä merkkinä toinen sovittu merkki. Joissakin tapauksissa käytetään samaa erikoismerkkiä sekä alku- että loppumerkkinä
