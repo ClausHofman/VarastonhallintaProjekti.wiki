@@ -16,3 +16,8 @@ Sanoman alussa on sovittu alkumerkki, yleensä jokin erikoismerkki. Sanoman viim
 Useita eri tietoja sisältävä sanoma luodaan usein käyttämällä otsikko-data-rakennetta (header-data). Jos otsikon jälkeen tulevan tiedon pituus on etukäteen tiedossa ei tarvita erillistä pituustietoa. Esim. kyseessä on vaikkapa 32 bittinen kokonaisluku, silloin ei tarvitse erikseen kertoa datan pituutta. Jos taas tietoon esim. merkkijono Etunimi, pituus ilmoitetaan otsikon jälkeen: Etunimi 4 Mari. Etunimi on otsikko, 4 merkkijonon pituus, ja varsinainen data on "Mari"
 
 ![Otsikko ja data -rakenne](https://github.com/ClausHofman/VarastonhallintaProjekti/blob/main/docs/pictures/3.png)
+
+## Tarkisteet
+Sanoma voi vioittua siirettäessä. Tästä käytetään yleisesti termiä korruptoitua (corrupt). Sen havaitsemiseksi läheteettävästä datasta, otsikoist ja mahdollisista alku- ja loppumerkeistä lasketaan sovitun algoritmin mukaan tarkiste. Yksinkertaisen tarkisteen perusteella voidaan havaita sanoman muuttuminen. Monimutkaisemman tarkisteen avulla voidaan myös korjata pieniä virheitä (ns. bittivirheet).
+
+!(https://github.com/ClausHofman/VarastonhallintaProjekti/blob/main/docs/pictures/4.png)
