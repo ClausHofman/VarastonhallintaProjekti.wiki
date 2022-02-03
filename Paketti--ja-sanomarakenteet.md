@@ -21,3 +21,8 @@ Useita eri tietoja sisältävä sanoma luodaan usein käyttämällä otsikko-dat
 Sanoma voi vioittua siirettäessä. Tästä käytetään yleisesti termiä korruptoitua (corrupt). Sen havaitsemiseksi läheteettävästä datasta, otsikoist ja mahdollisista alku- ja loppumerkeistä lasketaan sovitun algoritmin mukaan tarkiste. Yksinkertaisen tarkisteen perusteella voidaan havaita sanoman muuttuminen. Monimutkaisemman tarkisteen avulla voidaan myös korjata pieniä virheitä (ns. bittivirheet).
 
 ![](https://github.com/ClausHofman/VarastonhallintaProjekti/blob/main/docs/pictures/4.png)
+
+## Kapselointi
+Sanoman sisälle voi sijoittaa toisen sanoman. Tätä kutsutaan kapseloinniksi (Encapsulation). Esimerkiksi lähiverkon sanoma, jota kutsutaan Ethernet-kehykseksi (frame), kuljettaa sisällään IP-pakettia (tarkkaan ottaen IP-tietosähke eli datagrammi engl. (datagram). Tämä puolestan pitää sisällään TCP-paketin, jota kutsutaan segmentiksi (segment). Kullekin tasolle kirjoitetaan oma ohjelma, joka saa tutkia vain siihen tasoon kuuluvia otsakkeita ja dataa.
+
+![](https://github.com/ClausHofman/VarastonhallintaProjekti/blob/main/docs/pictures/5.png)
