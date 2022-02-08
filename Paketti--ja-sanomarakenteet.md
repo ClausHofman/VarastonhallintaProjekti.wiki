@@ -26,3 +26,48 @@ Sanoma voi vioittua siirettäessä. Tästä käytetään yleisesti termiä korru
 Sanoman sisälle voi sijoittaa toisen sanoman. Tätä kutsutaan kapseloinniksi (Encapsulation). Esimerkiksi lähiverkon sanoma, jota kutsutaan Ethernet-kehykseksi (frame), kuljettaa sisällään IP-pakettia (tarkkaan ottaen IP-tietosähke eli datagrammi engl. (datagram). Tämä puolestan pitää sisällään TCP-paketin, jota kutsutaan segmentiksi (segment). Kullekin tasolle kirjoitetaan oma ohjelma, joka saa tutkia vain siihen tasoon kuuluvia otsakkeita ja dataa.
 
 ![](https://github.com/ClausHofman/VarastonhallintaProjekti/blob/main/docs/pictures/5.png)
+
+Merkkijonosanomat
+Sanoma voi olla binäärinen (binary string) tai esim. heksadesimaaliluvuiksi koodattu (bin-hex coded), jolloin sanoman eri osissa eli ns. kentissä (field) voi olla eri tietotyyppien dataa. Usein päästään helpommalla kun kaikki tiedot muutetaan merkkijonoiksi (character string). Seuraavassa koodikatkelmassa on keskeisiä merkkijonojen käsittelyssä käytettäviä komentoja:
+
+# Luodaan merkkijonomuuttuja ja sijoitetaan sen arvoksi Hippopotamus
+teksti = 'Hippopotamus'
+
+# Merkkijonon kirjainmäärä saadaan selville len-funktion avulla
+pituus = len(teksti)
+print(pituus)
+
+# Merkkijonsta voidaan lukea yksittäisiä merkkejä indeksin avulla. Se alkaa aina 0:sta
+print('kolmas kirjain on', teksti[3-1])
+
+# Merkki voidaan tuottaa myös merkistön ASCII- tai Unicode-koodin avulla
+print(chr(44))
+
+# Merkin ASCII-koodiston mukaisen numeroarvon selvittämien
+print('h:n ASCII-arvo on', ord('h'))
+
+# Merkkijonot ovat objekteja, joissa on useita metodeja
+isolla = teksti.upper() # Muuttaa merkkijonon suuraakkosiksi
+print(isolla)
+s_paikka = teksti.find('s') #Etsii ensimmäisen s-kirjaimen indeksin
+print('Hippopotamus-sanassa s-kirjain on', s_paikka + 1, 'kirjain vasemmalta')
+
+# Merkkijon sisältämien merkkien tyyppiä voi myöskin tutkia metodien avulla
+print('Hippopotamus koostuu aakkosista', teksti.isalpha()) # -> True
+numerosarja = '123456'
+print('123456 koostuu numeroista', numerosarja.isdigit()) # -> Ture
+print('123456 koostuu numeroista', numerosarja.isnumeric()) # -> True
+rekkari = 'CPM-186'
+print('CPM-186 on aakkosnumeerinen tieto', rekkari.isalnum()) # -> False, mukana -, joka ei ole kirjain tai numero
+
+# Merkkijonosta voidaan poistaa välilyönnit alusta tai lopusta
+siivottava_merkkijono = ' Kauhea lumisade '
+print(siivottava_merkkijono)
+print(siivottava_merkkijono.lstrip()) # Poistetaan väli vasemmalta puolelta
+print(siivottava_merkkijono.rstrip()) # Poistetaan väli oikealta puolelta
+
+# Numeeroinen tieto muutetaan merkkijonoksi str-funktion avulla ja takaisin numeeriseen muotoon float- tai int-funktiolla
+numero_merkkijono = str(123) # Luku -> merkkijono
+liukuluku = float(numero_merkkijono) # Merkkijono -> liukuluku
+kokonaisluku = int(numero_merkkijono) # Merkkijono -> kokonaisluku
+print(numero_merkkijono, 'on liukulukuna', liukuluku,  'ja kokonaislukuna se on', kokonaisluku)
